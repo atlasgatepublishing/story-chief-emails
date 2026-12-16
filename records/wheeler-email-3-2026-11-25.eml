@@ -1,0 +1,317 @@
+Delivered-To: atlasgatepublishing@gmail.com
+Received: by 2002:ad4:4e4e:0:b0:921:7ec6:7e02 with SMTP id eb14csp1192897qvb; Wed, 25 Nov 2026 17:31:49 -0800 (PST)
+X-Received: by 2002:a05:6808:50a4:b0:577:2888:47b2 with SMTP id 5614622812f47-57a0a1094acmr22368977b6e.22.1795656709339; Wed, 25 Nov 2026 17:31:49 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1795656709; cv=none; d=google.com; s=arc-20260327; b=ABIbJzADDi9BNEQVezQ2TXbpvVbs2v/9sOkqJaa9vVM0D1Jv6wW1534lkjqStBZAsQ oB0oCQuM+1hLk0YuwsdPyVj+1lWtqKRpL7QJu866ZCxr1pEReqAUL7hMLQfS0GvO3qpl x5KSnpjiA4xfZ8fWpC7pQ+15CYmJbkxrAy0L0cu2R/JAzPjMnRA6nZL/y4v8+bz+PMUx muYSO1Tq6ZXnnmaSYJjox/c/N3oSuHJOhiKDdrq7qgs81c0FyeEpCj6U8OH4bwDsIFc1 YaSbk6ichLvbono6uSjRzr00IZ7E8gpO9K8Z5InrLA0yvXSzBOhDnD+UKz6v2rUYO/Rn dH7g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=thread-index:content-language:mime-version:message-id:date:subject :in-reply-to:references:to:from:dkim-signature; bh=ECgITJYUffovM1qxlCnFjnFhFm43aLiD+UHQgpn6KKs=; fh=KGpb73UMIn22+6y4mx+nqjjar0qDYuD9s2TVdloCneE=; b=cX5JNqBPja8AgrGMQyZbZE9CSJRd6a+0CEJDeBsFt+LIQV9TQuwY7lV19rstFQW5fZ 6w/haU3TmxhqyNoa3wX4DBvy/jFBGoe/iabkR6LqymuoIBwW66lZyXZYXfe8czvXzslT g5+vG3X9NbNN7ZH5R9NV2MhPX2UkfDzgIZMgGALH7aEdz7cNYs3KInYFlUs+kbqZvQ/V rbWJdI3z4cD8u0jzDt/F221GfuNsBRYk+JE3AUiyJqVpQkDcffULrTMS1yT5z4HNHvvF RhVOzkFwgd0HIhOZn0YoOd0CPMqRgA4SY8yOZD8jV/ldF5hsaAwb3F2cEBimzI5EkHe+ PtWQ==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@taylorvillepolice.com header.s=cti header.b=CqBYLVM4; spf=pass (google.com: domain of dwayne.wheeler@taylorvillepolice.com designates 82.26.201.15 as permitted sender) smtp.mailfrom=dwayne.wheeler@taylorvillepolice.com; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=taylorvillepolice.com
+Return-Path: <dwayne.wheeler@taylorvillepolice.com>
+Received: from smtp5.sendmetric.com (smtp5o.sendmetric.com. [82.26.201.15]) by mx.google.com with ESMTPS id 586e51a60fabf-4bc633281ecsi28608110fac.330.2026.11.25.17.31.48 for <atlasgatepublishing@gmail.com> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Wed, 25 Nov 2026 17:31:49 -0800 (PST)
+Received-SPF: pass (google.com: domain of dwayne.wheeler@taylorvillepolice.com designates 82.26.201.15 as permitted sender) client-ip=82.26.201.15;
+Authentication-Results: mx.google.com; dkim=pass header.i=@taylorvillepolice.com header.s=cti header.b=CqBYLVM4; spf=pass (google.com: domain of dwayne.wheeler@taylorvillepolice.com designates 82.26.201.15 as permitted sender) smtp.mailfrom=dwayne.wheeler@taylorvillepolice.com; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=taylorvillepolice.com
+Received: (Haraka outbound); Thu, 26 Nov 2026 01:31:48 +0000
+Authentication-Results: smtp5.sendmetric.com; auth=pass (login); dkim=pass header.i=@taylorvillepolice.com header.d=taylorvillepolice.com header.s=cti
+Received: from relay2.ctitech.com (relay2.ctitech.com [72.9.115.10]) by smtp5.sendmetric.com (Haraka) with ESMTPSA id 2EACDA41-C34C-4332-8691-3C0DD328CEF6.1 envelope-from <dwayne.wheeler@taylorvillepolice.com> tls TLS_AES_256_GCM_SHA384 (authenticated bits=0); Thu, 26 Nov 2026 01:31:47 +0000
+Received: from mx3.ctitech.com (mx3.ctitech.com [72.9.112.26]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange x25519) (No client certificate requested) by relay2.ctitech.com (Postfix) with ESMTPS id A2E418008B for <atlasgatepublishing@gmail.com>; Thu, 26 Nov 2026 01:31:47 +0000 (UTC)
+Received: from mx3.ctitech.com (localhost.localdomain [127.0.0.1]) by mx3.ctitech.com (Proxmox) with ESMTP id 787FA1C1FC0 for <atlasgatepublishing@gmail.com>; Wed, 25 Nov 2026 19:31:47 -0600 (CST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d= taylorvillepolice.com; h=cc:content-type:content-type:date:from :from:in-reply-to:message-id:mime-version:references:reply-to :subject:subject:to:to; s=cti; bh=ECgITJYUffovM1qxlCnFjnFhFm43aL iD+UHQgpn6KKs=; b=CqBYLVM4TqRjqW9Id1jwykVvH1lKlBDAWE9jbmwsMjuZNF QxvVspspBZgnObqaQYy9D1kuYJAguDTDFu5bhxJU5bvpWhrM8MepZay8NWYBiaNs gFKCLrhqsgR+m5dS/0iCqA3nCAef68AvKTAGAsDR/A/kQ6YOE4K1uRjYVMsjqPyy bXQl9fKBGzHehCyeSb2sWWgE9wojA3dxms0kwf5pgcrz37jhqjno6Okpz5nuMkoC EG9C3H9R7qfynwz2l7ZI9us1fsgL1iYgaRXSpFoiWfUFbiAdEDtGQ4MuPwjNSUSV j9C45SJYYzKUh2XjA9hsMd4VIRAc2bkyvsKPcoYQ==
+Received: from mail.ctitech.com (email.ctitech.com [72.9.112.13]) by mx3.ctitech.com (Proxmox) with ESMTPS id A06D41C1ED7 for <atlasgatepublishing@gmail.com>; Wed, 25 Nov 2026 19:31:43 -0600 (CST)
+X-AuthUser: dwayne.wheeler@taylorvillepolice.com
+Received: from BrianLaptop (unknown [72.9.115.65]) (Authenticated sender: dwayne.wheeler@taylorvillepolice.com) by mail.ctitech.com (Postfix) with ESMTPA id 6561F4063049 for <atlasgatepublishing@gmail.com>; Wed, 25 Nov 2026 19:31:43 -0600 (CST)
+From: <dwayne.wheeler@taylorvillepolice.com>
+To: "'AtlasGatePublishing'" <atlasgatepublishing@gmail.com>
+References: <CAPTKO_Ckj7ObjzF=q73jCj0rFJiyRqpmwKfVPE+L=iAsHeUPBg@mail.gmail.com> <D141E99F-D77E-C146-B9C4-EB752A47043E@hxcore.ol> <CAPTKO_AqMMFNZ_8m2MpqxixifiEx9_9+F_eP_4TgpFdLtqpVLw@mail.gmail.com>
+In-Reply-To: <CAPTKO_AqMMFNZ_8m2MpqxixifiEx9_9+F_eP_4TgpFdLtqpVLw@mail.gmail.com>
+Subject: RE: Request for comment, Monroe arrest and dismissal, Case #2025CF205
+Date: Wed, 25 Nov 2026 19:31:43 -0600
+Message-ID: <02c401dd7d45$e4b8bab0$ae2a3010$@taylorvillepolice.com>
+X-Mailer: Microsoft Outlook 16.0
+Content-Language: en-us
+Thread-Index: AQKyewH8PgjI97+WofmC0tLZ7aal+AFjbmoUAjvJY+u1eJplgA==
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+--- decoded text/plain part ---
+Dear Atlas Gate Publishing,
+
+Thank you for the opportunity to respond. After reviewing the case materials, I remain supportive of our officers’ professionalism and their actions based upon the information available at the time.
+
+I firmly believe in our judicial system and the principle that every individual is presumed innocent until proven guilty. Criminal charges may be dismissed for numerous reasons, including evidentiary considerations, witness cooperation, and legal issues. I respect the independent judgment and integrity of our State’s Attorney and encourage your publication to contact that office regarding the specific reasons for dismissal.
+
+In Mr. Monroe’s case, charges were dismissed without prejudice. A dismissal without prejudice allows the State to potentially refile those charges, subject to applicable law, whereas a dismissal with prejudice generally prevents those charges from being refiled. Neither dismissal, in and of itself, establishes that the original arrest lacked probable cause or that the officers engaged in misconduct. The decision to pursue or dismiss criminal charges rests with the prosecuting authority.
+
+1. Red and blue lights and WCIA correspondence
+
+My statements to WCIA reflected the information available to me at the time. The investigation documented an altercation that became physical, resulting in Mr. Monroe discharging pepper spray.
+
+Mr. Monroe had positioned his vehicle a 2017 Ford Explorer Police Edition directly behind the rental vehicle with his spot light on. Information regarding the red and blue lights was based upon eyewitness statements rather than independently verified physical evidence. The sergeant questioned a witness several times on body camera regarding her observations and willingness to testify. 
+
+Regarding my previous statement to WCIA concerning the vest worn by Mr. Monroe, the incident report specifically describes the item as a black ballistic vest carrier. My reference to a police vest was intended as a general description of the equipment, rather than a statement that the vest was officially issued law enforcement equipment or contained police insignia. For purposes of accuracy, the terminology documented in the incident report is the more precise description.
+
+My reference to illegal equipment concerned the pepper spray documented in the incident report, which formed the basis of the weapons charge approved at that time. That charge was subsequently dismissed.
+
+2. Witness statements
+
+I acknowledge the differences in the witness accounts. Ms. Nabor reported observing a spotlight, a vest, and an argument but did not observe red and blue lights. She also described the encounter as making her feel more “sketched out.” About him. 
+
+Officers considered the totality of the circumstances, including the differing witness accounts, when establishing probable cause.
+
+3. Discharge of pepper spray
+
+The officer’s narrative documents that Mr. Thomas threw water on Mr. Monroe before Mr. Monroe discharged pepper spray. Neither individual was charged specifically with battery arising from that exchange.
+
+4. Criminal charges
+
+The charges were presented to and approved by the State’s Attorney’s Office on the night of the arrest.
+
+The unlawful restraint allegation concerned Mr. Monroe positioning his vehicle behind the rental vehicle, reportedly preventing its occupants from leaving, and directing them to exit the vehicle. During the recorded interaction, Mr. Monroe admitted that he told them to get out of the car in our downtown area. You can see and hear on the video that he recorded the conversation which he self admits telling them to get out of the car. 
+
+According to the incident report, Mr. Monroe was unable to produce the rental agreement at the scene and in the video when asked he did not have any paperwork. 
+
+Questions regarding statutory interpretation, amended charges, and the subsequent dismissal should be directed to the State’s Attorney’s Office.
+
+5. Administrative review and media reporting
+
+I have personally reviewed this matter and remain supportive of our officers’ professionalism. When concerns arise regarding an investigation, we address them through the appropriate administrative and legal channels.
+
+A formal departmental press release was not issued. Information regarding the arrest was communicated through our departmental Facebook page.
+
+Our department does not routinely receive notification of every subsequent court disposition, nor do we routinely publish the disposition of every criminal case. Significant case dispositions may be addressed when appropriate.
+
+6. Towing and storage fees
+
+Upon learning of the dismissal, I began addressing the towing and storage concerns it has been taking care of a Mr. Jordon has possession of his vehicle. 
+
+Additional clarification
+
+Regardless of any applicable statutory exemptions, our department encourages individuals conducting repossessions to communicate with local law enforcement in advance. Proper communication and supporting documentation can help prevent misunderstandings and unnecessary confrontations.
+
+In the interest of transparency, I encourage your publication to make the legally releasable body-camera footage in whole and dispatch records available to your readers to provide the full context of the incident.
+
+The Taylorville Police Department remains committed to transparency, accountability, professionalism, and protecting the constitutional rights of every individual. We welcome fair, accurate, and comprehensive reporting.
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+Best wishes,
+
+Dwayne J. Wheeler, Ph.D.
+Chief of Police
+City of Taylorville
+217-824-2211
+
+Northwestern University School of Police Staff & Command — Class #414
+FBI-LEEDA Executive Leadership Institute — Class #436
+
+ 
+
+From: AtlasGatePublishing <atlasgatepublishing@gmail.com> 
+Sent: Sunday, November 22, 2026 8:45 PM
+To: Dwayne Wheeler <dwayne.wheeler@taylorvillepolice.com>
+Subject: Re: Request for comment, Monroe arrest and dismissal, Case #2025CF205
+
+ 
+
+Dear Chief Wheeler,
+
+ 
+
+Thank you for your response, and for your commitment to providing a substantive reply. We will defer further reporting on this matter until December 7, to allow the review you described, and we will publish your response in full and unedited, as previously committed. If the review requires additional time beyond December 7, please advise us. We are prepared to agree to a reasonable extension, as a complete response serves the public record better than a prompt one.
+
+A portion of your response addresses the assessment and handling of the call by your officers. 
+
+ 
+
+As Chief of Police, that assessment falls within your authority, and we will report your position on it fully and fairly. We write, however, to clarify the central question raised by our inquiry. It concerns statements made not by your officers, but by you personally, to the news media following the arrest. WCIA reported your account of this arrest as follows: that the altercation turned physical, which led to Monroe macing the person he pulled over and holding them at the scene against their will, and that once officers were on scene, they found Monroe wearing a police vest, having red and blue police lights on his car, and in possession of other illegal equipment in his vehicle, which he was using to pose as a police officer. No correction to that account has been reported. The department's Facebook post of September 19, 2025, announcing this arrest, has likewise not been updated to reflect the dismissal of all charges on October 20, 2026. 
+
+ 
+
+We therefore ask you directly: do you stand by that account today, in light of your department's own case file?
+
+ 
+
+For completeness, and so that your review encompasses the whole of our inquiry in a single document, we restate below the questions from our correspondence of November 22, in full:
+
+ 
+
+1.
+
+The red and blue lights your department described to WCIA, what physical, photographic, or video evidence of them exists?
+
+ 
+
+2.
+
+Witness Shalee Bayne's differing accounts (kids/daughter on bodycam; sister in her signed statement; "lights from a cell phone, a spotlight"), and witness Emily Nabor's written statement that there were "no police lights and only a spotlight."
+
+ 
+
+3.
+
+Your officer's narrative recording that Joshua Thomas threw water on Monroe before the mace.
+
+ 
+
+4.
+
+The third charge, unlawful use of a weapon by a felon, based on the position that a felon may not possess pepper spray, and the Illinois law relied on for it.
+
+ 
+
+5.
+
+Whether any internal review of this arrest has been conducted.
+
+ 
+
+6.
+
+Monroe's vehicle. In our first email we asked whether the department will authorize its release, and on reflection that was the wrong question. The release is not the department's to give. The tow company holds the vehicle for its towing and storage charges, now past $10,000, on a tow your department ordered the night of the arrest. So the question we should have asked is this one. Atlas Gate's view, based on the evidence in the department's own file, is that this arrest should never have taken place. 
+
+ 
+
+Do you believe it is fair that Mr. Monroe bears that bill?
+
+ 
+
+We appreciate your time, and your stated commitment to transparency, professionalism, and accountability.
+
+ 
+
+Respectfully,
+
+Atlas Gate Publishing
+
+ 
+
+On Sun, Nov 22, 2026, 8:19 PM Dwayne Wheeler <dwayne.wheeler@taylorvillepolice.com <mailto:dwayne.wheeler@taylorvillepolice.com> > wrote:
+
+Thank you for your correspondence and for providing the Taylorville Police Department an opportunity to respond.
+
+Although the department is not obligated to provide commentary on every media inquiry, I believe transparency, professionalism, and accountability are essential to maintaining public trust. For that reason, I am willing to address your questions through the appropriate channels.
+
+It is equally important that any discussion of this incident be based on the complete facts, available evidence, and applicable law, rather than isolated portions of reports or recordings.
+
+The dismissal of criminal charges is a matter of public record. However, a dismissal alone does not establish that an officer acted improperly, I appreciate that you understand that, just as an arrest does not establish a person’s guilt. Any assessment of the officers’ actions should consider the circumstances and information reasonably available to them at the time.
+
+I will have the relevant records and circumstances reviewed so that any substantive response from the department is accurate, factual, and consistent with applicable legal requirements.
+
+The Taylorville Police Department respects the role of the media and have a great working relationship with them.  I’m sure you know that since you are from the Springfield area.  Take Care. 
+
+Respectfully,
+
+ 
+
+ 
+
+ 
+
+Get Outlook for iOS <https://aka.ms/o0ukef> 
+
+Dwayne Wheeler, Ph.D.
+
+Chief of Police
+
+Taylorville Police Department
+
+City of Taylorville, Illinois
+
+ 
+
+ 
+
+  _____  
+
+From: AtlasGatePublishing <atlasgatepublishing@gmail.com <mailto:atlasgatepublishing@gmail.com> >
+Sent: Sunday, November 22, 2026 6:35 PM
+To: dwayne.wheeler@taylorvillepolice.com <mailto:dwayne.wheeler@taylorvillepolice.com>  <dwayne.wheeler@taylorvillepolice.com <mailto:dwayne.wheeler@taylorvillepolice.com> >
+Cc: kirsten.nelson@taylorvillepolice.com <mailto:kirsten.nelson@taylorvillepolice.com>  <kirsten.nelson@taylorvillepolice.com <mailto:kirsten.nelson@taylorvillepolice.com> >; ashley.bauer@taylorvillepolice.com <mailto:ashley.bauer@taylorvillepolice.com>  <ashley.bauer@taylorvillepolice.com <mailto:ashley.bauer@taylorvillepolice.com> >
+Subject: Request for comment, Monroe arrest and dismissal, Case #2025CF205
+
+ 
+
+Chief Wheeler, 
+
+Atlas Gate Publishing is preparing a report on the September 2025 
+arrest of Jordan Monroe and the State's dismissal of all charges in 
+October 2026. We have reviewed the full Taylorville Police case file 
+(Report #25T-7234) and the bodycam footage obtained under FOIA. 
+
+Before we publish, we are asking you and your department for comment 
+on the record, specifically on: 
+
+1. The red and blue lights your department described to WCIA, what 
+physical, photographic, or video evidence of them exists? 
+2. Witness Shalee Bayne's differing accounts (kids/daughter on 
+bodycam; sister in her signed statement; "lights from a cell phone, a 
+spotlight"), and witness Emily Nabor's written statement that there 
+were "no police lights and only a spotlight." 
+3. Your officer's narrative recording that Joshua Thomas threw water 
+on Monroe before the mace. 
+4. The third charge, unlawful use of a weapon by a felon, based on the 
+position that a felon may not possess pepper spray, and the Illinois 
+law relied on for it. 
+5. Whether any internal review of this arrest has been conducted. 
+6. Monroe's vehicle, still in the tow lot with charges now past 
+$10,000, and whether the department will authorize its release. 
+
+We will publish your response in full and unedited. If we do not hear 
+back, we will note that the department was asked for comment and did 
+not respond. 
+
+Atlas Gate Publishing 
+
+
+
+
+--- decoded text/html part ---
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40"><head><meta http-equiv=Content-Type content="text/html; charset=utf-8"><meta name=Generator content="Microsoft Word 15 (filtered medium)"><!--[if !mso]><style>v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style><![endif]--><style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:2 11 0 4 2 2 2 2 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+span.EmailStyle19
+	{mso-style-type:personal-reply;
+	font-family:"Times New Roman",serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]--></head><body lang=EN-US link=blue vlink=purple style='word-wrap:break-word'><div class=WordSection1><p><span style='font-family:"Times New Roman",serif'>Dear Atlas Gate Publishing,<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Thank you for the opportunity to respond. After reviewing the case materials, I remain supportive of our officers’ professionalism and their actions based upon the information available at the time.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>I firmly believe in our judicial system and the principle that every individual is presumed innocent until proven guilty. Criminal charges may be dismissed for numerous reasons, including evidentiary considerations, witness cooperation, and legal issues. I respect the independent judgment and integrity of our State’s Attorney and encourage your publication to contact that office regarding the specific reasons for dismissal.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>In Mr. Monroe’s case, charges were dismissed without prejudice. A dismissal without prejudice allows the State to potentially refile those charges, subject to applicable law, whereas a dismissal with prejudice generally prevents those charges from being refiled. Neither dismissal, in and of itself, establishes that the original arrest lacked probable cause or that the officers engaged in misconduct. The decision to pursue or dismiss criminal charges rests with the prosecuting authority.<o:p></o:p></span></p><p><strong>1. </strong><strong><span style='font-weight:normal'>Red and blue lights and WCIA correspondence</span></strong><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>My statements to WCIA reflected the information available to me at the time. The investigation documented an altercation that became physical, resulting in Mr. Monroe discharging pepper spray.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Mr. Monroe had positioned his vehicle a 2017 Ford Explorer Police Edition directly behind the rental vehicle with his spot light on. Information regarding the red and blue lights was based upon eyewitness statements rather than independently verified physical evidence. The sergeant questioned a witness several times on body camera regarding her observations and willingness to testify. <o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Regarding my previous statement to WCIA concerning the vest worn by Mr. Monroe, the incident report specifically describes the item as a black ballistic vest carrier. My reference to a police vest was intended as a general description of the equipment, rather than a statement that the vest was officially issued law enforcement equipment or contained police insignia. For purposes of accuracy, the terminology documented in the incident report is the more precise description.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>My reference to illegal equipment concerned the pepper spray documented in the incident report, which formed the basis of the weapons charge approved at that time. That charge was subsequently dismissed.<o:p></o:p></span></p><p><strong>2. </strong><strong><span style='font-weight:normal'>Witness statements</span></strong><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>I acknowledge the differences in the witness accounts. Ms. Nabor reported observing a spotlight, a vest, and an argument but did not observe red and blue lights. She also described the encounter as making her feel more “sketched out.” About him. <o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Officers considered the totality of the circumstances, including the differing witness accounts, when establishing probable cause.<o:p></o:p></span></p><p><strong>3. </strong><strong><span style='font-weight:normal'>Discharge of pepper spray</span></strong><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>The officer’s narrative documents that Mr. Thomas threw water on Mr. Monroe before Mr. Monroe discharged pepper spray. Neither individual was charged specifically with battery arising from that exchange.<o:p></o:p></span></p><p><strong>4. </strong><strong><span style='font-weight:normal'>Criminal charges</span></strong><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>The charges were presented to and approved by the State’s Attorney’s Office on the night of the arrest.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>The unlawful restraint allegation concerned Mr. Monroe positioning his vehicle behind the rental vehicle, reportedly preventing its occupants from leaving, and directing them to exit the vehicle. During the recorded interaction, Mr. Monroe admitted that he told them to get out of the car in our downtown area. You can see and hear on the video that he recorded the conversation which he self admits telling them to get out of the car. <o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>According to the incident report, Mr. Monroe was unable to produce the rental agreement at the scene and in the video when asked he did not have any paperwork. <o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Questions regarding statutory interpretation, amended charges, and the subsequent dismissal should be directed to the State’s Attorney’s Office.<o:p></o:p></span></p><p><strong>5. </strong><strong><span style='font-weight:normal'>Administrative review and media reporting</span></strong><b><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></b></p><p><span style='font-family:"Times New Roman",serif'>I have personally reviewed this matter and remain supportive of our officers’ professionalism. When concerns arise regarding an investigation, we address them through the appropriate administrative and legal channels.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>A formal departmental press release was not issued. Information regarding the arrest was communicated through our departmental Facebook page.<o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Our department does not routinely receive notification of every subsequent court disposition, nor do we routinely publish the disposition of every criminal case. Significant case dispositions may be addressed when appropriate.<o:p></o:p></span></p><p><strong>6. </strong><strong><span style='font-weight:normal'>Towing and storage fees</span></strong><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p><span style='font-family:"Times New Roman",serif'>Upon learning of the dismissal, I began addressing the towing and storage concerns it has been taking care of a Mr. Jordon has possession of his vehicle. <o:p></o:p></span></p><p><strong><span style='font-weight:normal'>Additional clarification</span></strong><b><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></b></p><p><span style='font-family:"Times New Roman",serif'>Regardless of any applicable statutory exemptions, our department encourages individuals conducting repossessions to communicate with local law enforcement in advance. Proper communication and supporting documentation can help prevent misunderstandings and unnecessary confrontations.<o:p></o:p></span></p><p><b><span style='font-family:"Times New Roman",serif'>In the interest of transparency, I encourage your publication to make the legally releasable body-camera footage in whole and dispatch records available to your readers to provide the full context of the incident.<o:p></o:p></span></b></p><p><span style='font-family:"Times New Roman",serif'>The Taylorville Police Department remains committed to transparency, accountability, professionalism, and protecting the constitutional rights of every individual. We welcome fair, accurate, and comprehensive reporting.<o:p></o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='font-size:11.0pt;font-family:"Calibri",sans-serif'><img width=108 height=107 style='width:1.125in;height:1.1166in' id="Picture_x0020_1" src="cid:image003.jpg@01DD7D13.99DA3CD0" alt="Emblem Final"></span><span style='font-family:"Times New Roman",serif'><o:p></o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto'><span style='font-family:"Times New Roman",serif'>Best wishes,<o:p></o:p></span></p><p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto'><b>Dwayne J. Wheeler, Ph.D.</b><span style='font-family:"Times New Roman",serif'><br><b>Chief of Police</b><br>City of Taylorville<br>217-824-2211<o:p></o:p></span></p><p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto'><span style='font-family:"Times New Roman",serif'>Northwestern University School of Police Staff &amp; Command — Class #414<br>FBI-LEEDA Executive Leadership Institute — Class #436<o:p></o:p></span></p><p class=MsoNormal><span style='font-family:"Times New Roman",serif'><o:p>&nbsp;</o:p></span></p><div style='border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0in 0in 0in'><p class=MsoNormal><b><span style='font-size:11.0pt;font-family:"Calibri",sans-serif'>From:</span></b><span style='font-size:11.0pt;font-family:"Calibri",sans-serif'> AtlasGatePublishing &lt;atlasgatepublishing@gmail.com&gt; <br><b>Sent:</b> Sunday, November 22, 2026 8:45 PM<br><b>To:</b> Dwayne Wheeler &lt;dwayne.wheeler@taylorvillepolice.com&gt;<br><b>Subject:</b> Re: Request for comment, Monroe arrest and dismissal, Case #2025CF205<o:p></o:p></span></p></div><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>Dear Chief Wheeler,<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>Thank you for your response, and for your commitment to providing a substantive reply. We will defer further reporting on this matter until December 7, to allow the review you described, and we will publish your response in full and unedited, as previously committed. If the review requires additional time beyond December 7, please advise us. We are prepared to agree to a reasonable extension, as a complete response serves the public record better than a prompt one.<o:p></o:p></p><p class=MsoNormal>A portion of your response addresses the assessment and handling of the call by your officers.&nbsp;<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>As Chief of Police, that assessment falls within your authority, and we will report your position on it fully and fairly. We write, however, to clarify the central question raised by our inquiry. It concerns statements made not by your officers, but by you personally, to the news media following the arrest. WCIA reported your account of this arrest as follows: that the altercation turned physical, which led to Monroe macing the person he pulled over and holding them at the scene against their will, and that once officers were on scene, they found Monroe wearing a police vest, having red and blue police lights on his car, and in possession of other illegal equipment in his vehicle, which he was using to pose as a police officer. No correction to that account has been reported. The department's Facebook post of September 19, 2025, announcing this arrest, has likewise not been updated to reflect the dismissal of all charges on October 20, 2026.&nbsp;<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>We therefore ask you directly: do you stand by that account today, in light of your department's own case file?<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>For completeness, and so that your review encompasses the whole of our inquiry in a single document, we restate below the questions from our correspondence of November 22, in full:<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>1.<o:p></o:p></p><p class=MsoNormal>The red and blue lights your department described to WCIA, what physical, photographic, or video evidence of them exists?<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>2.<o:p></o:p></p><p class=MsoNormal>Witness Shalee Bayne's differing accounts (kids/daughter on bodycam; sister in her signed statement; &quot;lights from a cell phone, a spotlight&quot;), and witness Emily Nabor's written statement that there were &quot;no police lights and only a spotlight.&quot;<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>3.<o:p></o:p></p><p class=MsoNormal>Your officer's narrative recording that Joshua Thomas threw water on Monroe before the mace.<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>4.<o:p></o:p></p><p class=MsoNormal>The third charge, unlawful use of a weapon by a felon, based on the position that a felon may not possess pepper spray, and the Illinois law relied on for it.<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>5.<o:p></o:p></p><p class=MsoNormal>Whether any internal review of this arrest has been conducted.<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>6.<o:p></o:p></p><p class=MsoNormal>Monroe's vehicle. In our first email we asked whether the department will authorize its release, and on reflection that was the wrong question. The release is not the department's to give. The tow company holds the vehicle for its towing and storage charges, now past $10,000, on a tow your department ordered the night of the arrest. So the question we should have asked is this one. Atlas Gate's view, based on the evidence in the department's own file, is that this arrest should never have taken place.&nbsp;<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>Do you believe it is fair that Mr. Monroe bears that bill?<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>We appreciate your time, and your stated commitment to transparency, professionalism, and accountability.<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>Respectfully,<o:p></o:p></p><p class=MsoNormal>Atlas Gate Publishing<o:p></o:p></p><p class=MsoNormal><o:p>&nbsp;</o:p></p><p class=MsoNormal>On Sun, Nov 22, 2026, 8:19<span style='font-family:"Arial",sans-serif'> </span>PM Dwayne Wheeler &lt;<a href="mailto:dwayne.wheeler@taylorvillepolice.com">dwayne.wheeler@taylorvillepolice.com</a>&gt; wrote:<o:p></o:p></p><blockquote style='border:none;border-left:solid #CCCCCC 1.0pt;padding:0in 0in 0in 6.0pt;margin-left:4.8pt;margin-right:0in'><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>Thank you for your correspondence and for providing the Taylorville Police Department an opportunity to respond.</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>Although the department is not obligated to provide commentary on every media inquiry, I believe transparency, professionalism, and accountability are essential to maintaining public trust. For that reason, I am willing to address your questions through the appropriate channels.</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>It is equally important that any discussion of this incident be based on the complete facts, available evidence, and applicable law, rather than isolated portions of reports or recordings.</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>The dismissal of criminal charges is a matter of public record. However, a dismissal alone does not establish that an officer acted improperly, I appreciate that you understand that, just as an arrest does not establish a person’s guilt. Any assessment of the officers’ actions should consider the circumstances and information reasonably available to them at the time.</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>I will have the relevant records and circumstances reviewed so that any substantive response from the department is accurate, factual, and consistent with applicable legal requirements.</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>The Taylorville Police Department respects the role of the media and have a great working relationship with them.&nbsp; I’m sure you know that since you are from the Springfield area.&nbsp; Take Care.&nbsp;</span><o:p></o:p></p><p style='mso-margin-top-alt:0in;margin-right:0in;margin-bottom:9.0pt;margin-left:0in'><span style='color:black'>Respectfully,</span><o:p></o:p></p><p class=MsoNormal><span style='color:black'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='color:black'><o:p>&nbsp;</o:p></span></p><div id="m_1223711473732596775ms-outlook-mobile-body-separator-line"><p class=MsoNormal><o:p>&nbsp;</o:p></p></div><div id="m_1223711473732596775ms-outlook-mobile-signature"><p class=MsoNormal><span style='color:black'>Get <a href="https://aka.ms/o0ukef" target="_blank">Outlook for iOS</a><o:p></o:p></span></p><p style='margin:0in'><b><span style='font-size:11.0pt;color:#0D0D0D'>Dwayne Wheeler, Ph.D.</span></b><span style='color:black'><o:p></o:p></span></p><p style='margin:0in'><span style='color:#0D0D0D'>Chief of Police</span><span style='color:black'><o:p></o:p></span></p><p style='margin:0in'><span style='color:#0D0D0D'>Taylorville Police Department</span><span style='color:black'><o:p></o:p></span></p><p style='margin:0in'><span style='color:#0D0D0D'>City of Taylorville, Illinois</span><span style='color:black'><o:p></o:p></span></p><p class=MsoNormal><span style='color:black'><o:p>&nbsp;</o:p></span></p><p class=MsoNormal><span style='color:black'><o:p>&nbsp;</o:p></span></p></div><div id="m_1223711473732596775mail-editor-reference-message-container"><div id="m_1223711473732596775mail-editor-reference-message-container"><div class=MsoNormal align=center style='text-align:center'><hr size=2 width="98%" align=center></div><div id="m_1223711473732596775divRplyFwdMsg"><p class=MsoNormal><b><span style='font-family:"Calibri",sans-serif'>From:</span></b><span style='font-family:"Calibri",sans-serif'> AtlasGatePublishing &lt;<a href="mailto:atlasgatepublishing@gmail.com" target="_blank">atlasgatepublishing@gmail.com</a>&gt;<br><b>Sent:</b> Sunday, November 22, 2026 6:35 PM<br><b>To:</b> <a href="mailto:dwayne.wheeler@taylorvillepolice.com" target="_blank">dwayne.wheeler@taylorvillepolice.com</a> &lt;<a href="mailto:dwayne.wheeler@taylorvillepolice.com" target="_blank">dwayne.wheeler@taylorvillepolice.com</a>&gt;<br><b>Cc:</b> <a href="mailto:kirsten.nelson@taylorvillepolice.com" target="_blank">kirsten.nelson@taylorvillepolice.com</a> &lt;<a href="mailto:kirsten.nelson@taylorvillepolice.com" target="_blank">kirsten.nelson@taylorvillepolice.com</a>&gt;; <a href="mailto:ashley.bauer@taylorvillepolice.com" target="_blank">ashley.bauer@taylorvillepolice.com</a> &lt;<a href="mailto:ashley.bauer@taylorvillepolice.com" target="_blank">ashley.bauer@taylorvillepolice.com</a>&gt;<br><b>Subject:</b> Request for comment, Monroe arrest and dismissal, Case #2025CF205</span><o:p></o:p></p><p class=MsoNormal><span style='font-family:"Calibri",sans-serif'>&nbsp;<o:p></o:p></span></p></div><p class=MsoNormal style='margin-bottom:12.0pt'>Chief Wheeler, <br><br>Atlas Gate Publishing is preparing a report on the September 2025 <br>arrest of Jordan Monroe and the State's dismissal of all charges in <br>October 2026. We have reviewed the full Taylorville Police case file <br>(Report #25T-7234) and the bodycam footage obtained under FOIA. <br><br>Before we publish, we are asking you and your department for comment <br>on the record, specifically on: <br><br>1. The red and blue lights your department described to WCIA, what <br>physical, photographic, or video evidence of them exists? <br>2. Witness Shalee Bayne's differing accounts (kids/daughter on <br>bodycam; sister in her signed statement; &quot;lights from a cell phone, a <br>spotlight&quot;), and witness Emily Nabor's written statement that there <br>were &quot;no police lights and only a spotlight.&quot; <br>3. Your officer's narrative recording that Joshua Thomas threw water <br>on Monroe before the mace. <br>4. The third charge, unlawful use of a weapon by a felon, based on the <br>position that a felon may not possess pepper spray, and the Illinois <br>law relied on for it. <br>5. Whether any internal review of this arrest has been conducted. <br>6. Monroe's vehicle, still in the tow lot with charges now past <br>$10,000, and whether the department will authorize its release. <br><br>We will publish your response in full and unedited. If we do not hear <br>back, we will note that the department was asked for comment and did <br>not respond. <br><br>Atlas Gate Publishing <o:p></o:p></p></div></div></blockquote></div></body></html>
